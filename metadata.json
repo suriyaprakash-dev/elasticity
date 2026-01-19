@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PriceElastic-AI",
+  "description": "A sophisticated price elasticity of demand analysis dashboard for retail products, powered by Gemini 3 Pro. Calculate PED, visualize demand curves, and receive AI-driven pricing optimization strategies.",
+  "requestFramePermissions": []
+}
